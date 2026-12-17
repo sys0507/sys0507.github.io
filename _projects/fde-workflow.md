@@ -2,9 +2,9 @@
 title: "FDE Workflow"
 description: "Twenty-seven agent skills that take an enterprise AI project from one sentence of customer need to tested, delivered software, for Codex and Claude Code."
 lede: "Twenty-seven agent skills that take an enterprise AI project from customer need to tested, delivered software: understand, specify, build and verify, deliver."
-order: 2
+order: 1
 channel: code
-period: "2026"
+period: "Oct – Dec 2026"
 role: "Author and maintainer"
 keywords: [Enterprise AI, Spec-Driven Development (SDD)]
 stack: [Agent Skills, Claude Code, Codex, Python, Markdown]
