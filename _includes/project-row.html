@@ -1,6 +1,7 @@
 {%- assign pr = include.project -%}
+{%- assign href = pr.href | default: pr.url -%}
 <article class="project-row channel-{{ pr.channel }}">
-  <a class="project-fig" href="{{ pr.url | relative_url }}" tabindex="-1" aria-hidden="true">
+  <a class="project-fig" href="{{ href | relative_url }}" tabindex="-1" aria-hidden="true">
     {%- if pr.thumb %}
     <img src="{{ pr.thumb | relative_url }}" alt="{{ pr.thumb_alt | default: pr.cover_alt | escape }}" width="1536" height="1024" {% if include.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
     {%- else %}
@@ -8,9 +9,9 @@
     {%- endif %}
   </a>
   <div class="project-body">
-    <p class="project-meta"><span class="channel-tag">{% case pr.channel %}{% when 'code' %}Code{% when 'merge' %}Research + code{% else %}Research{% endcase %}</span><span class="period">{{ pr.period }}</span></p>
+    <p class="project-meta"><span class="channel-tag">{% case pr.channel %}{% when 'code' %}Code{% when 'merge' %}Research + code{% when 'fun' %}Entertainment{% else %}Research{% endcase %}</span><span class="period">{{ pr.period }}</span></p>
     {%- assign hl = include.level | default: 3 -%}
-    <h{{ hl }} class="project-title"><a href="{{ pr.url | relative_url }}">{{ pr.title }}</a></h{{ hl }}>
+    <h{{ hl }} class="project-title"><a href="{{ href | relative_url }}">{{ pr.title }}</a></h{{ hl }}>
     <p class="project-lede">{{ pr.lede | smartify }}</p>
     {%- if pr.outcomes %}
     <ul class="outcomes" role="list">
@@ -21,7 +22,7 @@
     {%- endif %}
     {% include stack-chips.html items=pr.stack extra=pr.keywords %}
     <p class="project-links">
-      <a href="{{ pr.url | relative_url }}">Read the case study<span class="visually-hidden">: {{ pr.title }}</span></a>
+      <a href="{{ href | relative_url }}">{% if pr.link_text %}{{ pr.link_text }}{% else %}Read the case study{% endif %}<span class="visually-hidden">: {{ pr.title }}</span></a>
       {%- if pr.repo %}<a href="{{ pr.repo }}">Source on GitHub</a>{% endif -%}
       {%- if pr.paper %}<a href="{{ pr.paper }}">Paper</a>{% endif -%}
     </p>

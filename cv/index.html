@@ -5,7 +5,7 @@ description: "Curriculum vitae of Miao Li, Ph.D.: Senior Scientist at AstraZenec
 body_class: cv-page
 ---
 {%- assign pubs = site.data.publications -%}
-{%- assign projects = site.projects | sort: "order" -%}
+{%- assign projects = site.projects | where_exp: "p", "p.channel != 'fun'" | sort: "order" -%}
 <div class="wrap cv">
   <header class="page-head cv-head">
     <h1>{{ site.author.name }}, {{ site.author.honorific }}</h1>
