@@ -10,7 +10,7 @@ intro_video:
 ---
 {%- include jsonld-person.html -%}
 {%- assign pubs = site.data.publications -%}
-{%- assign projects = site.projects | sort: "order" -%}
+{%- assign projects = site.projects | where_exp: "p", "p.channel != 'fun'" | sort: "order" -%}
 
 <section class="hero wrap" aria-labelledby="hero-name">
   <div class="hero-text">
