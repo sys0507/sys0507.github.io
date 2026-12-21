@@ -1,0 +1,478 @@
+《南方落雨北方落雪》影像朗诵 · 制作与署名 / Credits
+=====================================================
+
+原文 Text
+  黑白《南方落雨北方落雪》，选自《散文·海外版》2004年第3期。原文著作权归原作者所有；本片为个人非商业朗诵作品。
+  朗诵时更正了原文中的几处明显排印错误：湿庭筠→温庭筠，熢火台→烽火台，冰天雪里→冰天雪地，男方→南方，横雪→横扫。
+
+朗诵 Narration（第二版）
+  男女对诵，Qwen3-TTS（阿里通义千问团队，Apache-2.0 开源模型）合成。两位朗诵者都是根据文字描述“设计”出的
+  原创声音（女声（第三版重录）：成熟的女中音舞台朗诵者，温暖醇厚又有穿透力，语速舒缓、抑扬顿挫鲜明；男声：五十岁左右的男中低音，浑厚低沉、宽广有力），
+  并非任何真实人物的声音。先用 VoiceDesign 模型录一段较长的抒情朗诵作为声音样本，再由 Base 模型以该样本逐句朗读全文，
+  使音色从头到尾一致；按句生成多遍，经语音识别核对字词、声纹比对音色后择优，并按标点放宽气口停顿。
+  逐字时间由 MMS 强制对齐（torchaudio）得到，字幕、诗句与画面按字切换。
+  两处合诵句（“黄河长江最终在茫茫的大海上热烈拥抱”“因为，南方北方都在同一片国土之上”）逐字对齐时间后叠加。
+  第一版朗诵（Microsoft Edge 神经网络语音 晓晓 / 云健）已替换。
+
+音乐与音效 Music & Sound
+  原创配乐（南方：D 宫调五声音阶，古筝·笛子；北方：A 羽调，二胡·圆号·太鼓·梆子·板胡），
+  以 FluidSynth + GeneralUser GS 音色库（S. Christian Collins）渲染。雨、风雪、雷、江河、海浪、驼铃、钟声等音效均为程序合成。
+
+三维地图 3D Map
+  NASA Blue Marble: Next Generation 与 VIIRS City Lights 2012（NASA Earth Observatory / GIBS，公有领域）
+  Terrain Tiles（Mapzen / AWS Open Data：SRTM、GMTED2010、ETOPO1 等）· Natural Earth 河流数据（公有领域）
+  使用 three.js 实时渲染；秦岭—淮河线、季风与寒潮流线为示意。
+
+其他 Other
+  字体：马善政毛笔楷书 Ma Shan Zheng（SIL OFL）· 思源宋体 Noto Serif CJK（SIL OFL）
+  照片景深估计：Depth Anything V2 · 图片检索：Google Landmarks Dataset v2、Wikidata
+
+影像 Photographs & Artworks（Wikimedia Commons，按出场顺序）
+- [rice_paddy] 雨总是落在秧青色的南方，…
+    大寨晨光 - panoramio (7).jpg
+    作者/Author: jiang-wen-jie · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%A4%A7%E5%AF%A8%E6%99%A8%E5%85%89_-_panoramio_%287%29.jpg
+- [hanshan] 落在姑苏寒山寺、徽州西递村，…
+    Hanshan Temple (2).jpg
+    作者/Author: kevinmcgill from Den Bosch, Netherlands · 许可/License: CC BY-SA 2.0
+    https://commons.wikimedia.org/wiki/File%3AHanshan_Temple_%282%29.jpg
+- [xidi] 落在姑苏寒山寺、徽州西递村，…
+    Hongcun, Wuyuan, 2021-09-24 02.jpg
+    作者/Author: Siyuwj · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AHongcun%2C_Wuyuan%2C_2021-09-24_02.jpg
+- [qinhuai] 落在秦淮河的灯影里、富春江的柔波上。…
+    白鹭洲夜景.jpg
+    作者/Author: 极度深寒极度深寒 · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E7%99%BD%E9%B9%AD%E6%B4%B2%E5%A4%9C%E6%99%AF.jpg
+- [fuchun] 落在秦淮河的灯影里、富春江的柔波上。…
+    Fuchun River View from Guan Hill 2015-05.JPG
+    作者/Author: 猫猫的日记本 · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AFuchun_River_View_from_Guan_Hill_2015-05.JPG
+- [tiles] 打湿了鱼鳞瓦、风火墙、草顶屋、吊脚楼，…
+    Shantang Street, Gusu, Suzhou, Jiangsu, China - panoramio (31).jpg
+    作者/Author: song songroov · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3AShantang_Street%2C_Gusu%2C_Suzhou%2C_Jiangsu%2C_China_-_panoramio_%2831%29.jpg
+- [firewall] 打湿了鱼鳞瓦、风火墙、草顶屋、吊脚楼，…
+    宏村8-爵士鼓手 - panoramio.jpg
+    作者/Author: 爵士鼓手 · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%AE%8F%E6%9D%918-%E7%88%B5%E5%A3%AB%E9%BC%93%E6%89%8B_-_panoramio.jpg
+- [thatch] 打湿了鱼鳞瓦、风火墙、草顶屋、吊脚楼，…
+    Du Fu Thatched Cottage Museum 187 (14432077735).jpg
+    作者/Author: LanguageTeaching · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3ADu_Fu_Thatched_Cottage_Museum_187_%2814432077735%29.jpg
+- [stilt] 打湿了鱼鳞瓦、风火墙、草顶屋、吊脚楼，…
+    凤凰 - panoramio (1).jpg
+    作者/Author: guan · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%87%A4%E5%87%B0_-_panoramio_%281%29.jpg
+- [hengshan] 打湿了衡山、庐山、峨眉山、雁荡山，…
+    Hengshan 0836.JPG
+    作者/Author: Doctoroftcm · 许可/License: GFDL
+    https://commons.wikimedia.org/wiki/File%3AHengshan_0836.JPG
+- [lushan] 打湿了衡山、庐山、峨眉山、雁荡山，…
+    庐山日出.JPG
+    作者/Author: No machine-readable author provided. Chenyun~commonswiki assumed (based on copyright claims). · 许可/License: CC BY-SA 2.5
+    https://commons.wikimedia.org/wiki/File%3A%E5%BA%90%E5%B1%B1%E6%97%A5%E5%87%BA.JPG
+- [emei] 打湿了衡山、庐山、峨眉山、雁荡山，…
+    峨眉山风景区 Mount Emei Scenic Area 07.jpg
+    作者/Author: George N · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%B3%A8%E7%9C%89%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA_Mount_Emei_Scenic_Area_07.jpg
+- [yandang] 打湿了衡山、庐山、峨眉山、雁荡山，…
+    雁荡山 - panoramio - Likaihua (2).jpg
+    作者/Author: Likaihua · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E9%9B%81%E8%8D%A1%E5%B1%B1_-_panoramio_-_Likaihua_%282%29.jpg
+- [taihu] 打湿了太湖、洪湖、洞庭湖、鄱阳湖，…
+    Wuxi Taihu lake Changchun bridge.jpg
+    作者/Author: 2009/Synyan；2014/藍風攝影 · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AWuxi_Taihu_lake_Changchun_bridge.jpg
+- [honghu] 打湿了太湖、洪湖、洞庭湖、鄱阳湖，…
+    深圳洪湖公园，6月荷花展.jpeg
+    作者/Author: 蒭藁增二 · 许可/License: GFDL
+    https://commons.wikimedia.org/wiki/File%3A%E6%B7%B1%E5%9C%B3%E6%B4%AA%E6%B9%96%E5%85%AC%E5%9B%AD%EF%BC%8C6%E6%9C%88%E8%8D%B7%E8%8A%B1%E5%B1%95.jpeg
+- [dongting] 打湿了太湖、洪湖、洞庭湖、鄱阳湖，…
+    巴陵广场拍摄洞庭湖.jpg
+    作者/Author: 蓝芷怡 at Chinese Wikipedia · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%B7%B4%E9%99%B5%E5%B9%BF%E5%9C%BA%E6%8B%8D%E6%91%84%E6%B4%9E%E5%BA%AD%E6%B9%96.jpg
+- [poyang] 打湿了太湖、洪湖、洞庭湖、鄱阳湖，…
+    Schneekranich Grus leucogeranus 090501 We 147.JPG
+    作者/Author: BS Thurner Hof · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3ASchneekranich_Grus_leucogeranus_090501_We_147.JPG
+- [duanqiao] 打湿了白娘子的断桥、李煜的雕栏、唐伯虎的桃花…
+    断桥上看杭州.jpg
+    作者/Author: 上海道台 · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3A%E6%96%AD%E6%A1%A5%E4%B8%8A%E7%9C%8B%E6%9D%AD%E5%B7%9E.jpg
+- [diaolan] 打湿了白娘子的断桥、李煜的雕栏、唐伯虎的桃花…
+    Lingering Garden, Suzhou, China (2015) - 04.jpg
+    作者/Author: Another Believer · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3ALingering_Garden%2C_Suzhou%2C_China_%282015%29_-_04.jpg
+- [taohua] 打湿了白娘子的断桥、李煜的雕栏、唐伯虎的桃花…
+    Prunus persica Blüten 20220327 02.jpg
+    作者/Author: Uoaei1 · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3APrunus_persica_Bl%C3%BCten_20220327_02.jpg
+- [qingshan] 打湿了白娘子的断桥、李煜的雕栏、唐伯虎的桃花…
+    Wen Tingyun.jpg
+    作者/Author: unknown · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3AWen_Tingyun.jpg
+- [plum_rain] 梅子黄时雨，…
+    Apricots.jpg
+    作者/Author: Fir0002 · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AApricots.jpg
+- [watertown] 黄梅时节家家雨，…
+    Nanxun - Ancient water town - 0100.jpg
+    作者/Author: Stefan Fussan (1970– ) · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3ANanxun_-_Ancient_water_town_-_0100.jpg
+- [river_night] 寒雨连江夜入吴，…
+    芙蓉楼1.jpg
+    作者/Author: 三猎 · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3A%E8%8A%99%E8%93%89%E6%A5%BC1.jpg
+- [bashan] 巴山夜雨涨秋池——…
+    Shibaozhai leaning red pavilion and temple.jpg
+    作者/Author: Richardelainechambers · 许可/License: GFDL
+    https://commons.wikimedia.org/wiki/File%3AShibaozhai_leaning_red_pavilion_and_temple.jpg
+- [south_wide] 这是南方的雨啊。…
+    西湖雨雾 - panoramio.jpg
+    作者/Author: 薄兰安 · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E8%A5%BF%E6%B9%96%E9%9B%A8%E9%9B%BE_-_panoramio.jpg
+- [apricot] 在江南三月杏花村，一蓑纷飞的细雨中，…
+    Wuyuan jiangling.jpg
+    作者/Author: YaPEX · 许可/License: CC BY-SA 2.0
+    https://commons.wikimedia.org/wiki/File%3AWuyuan_jiangling.jpg
+- [suoyi] 在江南三月杏花村，一蓑纷飞的细雨中，…
+    Rzeka Li.jpg
+    作者/Author: Halaston · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3ARzeka_Li.jpg
+- [grass_pond] 我们看见严凤英赤脚在青草池塘畔“打猪草”，…
+    South Lake of Hongcun 20141110.JPG
+    作者/Author: 颐园新居 · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3ASouth_Lake_of_Hongcun_20141110.JPG
+- [huangmei] 我们看见严凤英赤脚在青草池塘畔“打猪草”，…
+    HuangmeiOpera.jpg
+    作者/Author: Lavastyle from (optional) · 许可/License: CC BY-SA 2.0
+    https://commons.wikimedia.org/wiki/File%3AHuangmeiOpera.jpg
+- [chuiyan] 让人想起南方的故乡的炊烟、牧歌与青梅竹马。…
+    黟县宏村 - panoramio (2).jpg
+    作者/Author: gdczjkk · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E9%BB%9F%E5%8E%BF%E5%AE%8F%E6%9D%91_-_panoramio_%282%29.jpg
+- [muge] 让人想起南方的故乡的炊烟、牧歌与青梅竹马。…
+    Wasserbüffel (25787818312).jpg
+    作者/Author: Eleleleven from Bielefeld, Deutschland · 许可/License: CC BY-SA 2.0
+    https://commons.wikimedia.org/wiki/File%3AWasserb%C3%BCffel_%2825787818312%29.jpg
+- [qingmei] 让人想起南方的故乡的炊烟、牧歌与青梅竹马。…
+    Bamboo forest.jpg
+    作者/Author: Kamakura · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3ABamboo_forest.jpg
+- [loess_snow] 雪总是落在赭黄色的北方，…
+    绥德远眺-远古的守望 - panoramio.jpg
+    作者/Author: 鲍向阳 · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E7%BB%A5%E5%BE%B7%E8%BF%9C%E7%9C%BA-%E8%BF%9C%E5%8F%A4%E7%9A%84%E5%AE%88%E6%9C%9B_-_panoramio.jpg
+- [mawei] 落在长安马嵬坡、黄河风陵渡，…
+    Yang Guifei Tomb.JPG
+    作者/Author: Acstar · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AYang_Guifei_Tomb.JPG
+- [fenglingdu] 落在长安马嵬坡、黄河风陵渡，…
+    202309 Tongguan Ancient City Overview.jpg
+    作者/Author: MNXANL · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3A202309_Tongguan_Ancient_City_Overview.jpg
+- [qianling] 落在乾陵黄土塬下、边关烽火台上。…
+    Qianling Processionsvägen.JPG
+    作者/Author: Bairuilong · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AQianling_Processionsv%C3%A4gen.JPG
+- [beacon] 落在乾陵黄土塬下、边关烽火台上。…
+    Hanmuren.JPG
+    作者/Author: Bairuilong · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AHanmuren.JPG
+- [pingyao] 覆盖着平遥老宅、草原敖包、黄土窑洞、四合大院…
+    Old Chinese Rooftops (220031133).jpeg
+    作者/Author: Francisco Anzola · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3AOld_Chinese_Rooftops_%28220031133%29.jpeg
+- [aobao] 覆盖着平遥老宅、草原敖包、黄土窑洞、四合大院…
+    Ovoo.JPG
+    作者/Author: Bouette. · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AOvoo.JPG
+- [yaodong] 覆盖着平遥老宅、草原敖包、黄土窑洞、四合大院…
+    Cave houses shanxi 1.jpg
+    作者/Author: Meier&Poehlmann · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3ACave_houses_shanxi_1.jpg
+- [siheyuan] 覆盖着平遥老宅、草原敖包、黄土窑洞、四合大院…
+    Lingshi Jingsheng Wangjia Dayuan 2013.08.24 14-12-19.jpg
+    作者/Author: Zhangzhugang · 许可/License: GFDL
+    https://commons.wikimedia.org/wiki/File%3ALingshi_Jingsheng_Wangjia_Dayuan_2013.08.24_14-12-19.jpg
+- [tianshan] 覆盖着天山、阴山、昆仑山、祁连山，…
+    Xinjiang 天山山脉Mt.Tianshan(2) (5277335178).jpg
+    作者/Author: lwtt93 from Shanghai, China · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3AXinjiang_%E5%A4%A9%E5%B1%B1%E5%B1%B1%E8%84%89Mt.Tianshan%282%29_%285277335178%29.jpg
+- [yinshan] 覆盖着天山、阴山、昆仑山、祁连山，…
+    远望敖包山 - panoramio.jpg
+    作者/Author: 天王星 · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E8%BF%9C%E6%9C%9B%E6%95%96%E5%8C%85%E5%B1%B1_-_panoramio.jpg
+- [kunlun] 覆盖着天山、阴山、昆仑山、祁连山，…
+    Yuzhu Peak.jpg
+    作者/Author: Zhangmoon618 · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AYuzhu_Peak.jpg
+- [qilian] 覆盖着天山、阴山、昆仑山、祁连山，…
+    Qilian landscape.jpg
+    作者/Author: Stefan Wagener (https://www.flickr.com/photos/stefanwagener/) · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3AQilian_landscape.jpg
+- [weihe] 覆盖着渭河、黄河、塔里木河、绥芬河，…
+    7001在过渭河 10.jpg
+    作者/Author: Liuxingy · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3A7001%E5%9C%A8%E8%BF%87%E6%B8%AD%E6%B2%B3_10.jpg
+- [huanghe] 覆盖着渭河、黄河、塔里木河、绥芬河，…
+    HukouWaterfall4.jpg
+    作者/Author: Taken by Fanghong · 许可/License: GFDL
+    https://commons.wikimedia.org/wiki/File%3AHukouWaterfall4.jpg
+- [tarim] 覆盖着渭河、黄河、塔里木河、绥芬河，…
+    Tarim Desert Highway - Desert poplars, Xinjiang, China.jpg
+    作者/Author: Yoshi Canopus · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3ATarim_Desert_Highway_-_Desert_poplars%2C_Xinjiang%2C_China.jpg
+- [suifen] 覆盖着渭河、黄河、塔里木河、绥芬河，…
+    Razdolnaya River from Baranovsky volcano.jpg
+    作者/Author: Chakat Rimm at Russian Wikipedia · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3ARazdolnaya_River_from_Baranovsky_volcano.jpg
+- [wenji] 覆盖着蔡文姬的斗篷、穆桂英的战袍、苏武的额发…
+    畫麗珠萃秀 Gathering Gems of Beauty (漢蔡文姬) 2.jpg
+    作者/Author: Identified as He Dazi (赫達資) · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3A%E7%95%AB%E9%BA%97%E7%8F%A0%E8%90%83%E7%A7%80_Gathering_Gems_of_Beauty_%28%E6%BC%A2%E8%94%A1%E6%96%87%E5%A7%AC%29_2.jpg
+- [muguiying] 覆盖着蔡文姬的斗篷、穆桂英的战袍、苏武的额发…
+    Muguiying 1786.jpg
+    作者/Author: Illustrator unknown, novelist = Ji Zhenlun (紀振倫) (Life time: This is from a book printed 130 years ago.) · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3AMuguiying_1786.jpg
+- [suwu] 覆盖着蔡文姬的斗篷、穆桂英的战袍、苏武的额发…
+    Su Wu.jpg
+    作者/Author: unknown · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3ASu_Wu.jpg
+- [genghis_tomb] 覆盖着蔡文姬的斗篷、穆桂英的战袍、苏武的额发…
+    成吉思汗陵2021.jpg
+    作者/Author: ScareCriterion12 · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3A%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E9%99%B52021.jpg
+- [horseman] 大雪满弓刀，…
+    Mare and Foal.jpg
+    作者/Author: Steven Burt · 许可/License: CC BY-SA 2.0
+    https://commons.wikimedia.org/wiki/File%3AMare_and_Foal.jpg
+- [greatwall_snow] 燕山雪花大如席，…
+    Greatwall9.jpg
+    作者/Author: Jacob Ehnmark from Sendai, Japan · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3AGreatwall9.jpg
+- [huanghe_quiet] 雪落黄河静无声，…
+    Yellow River - panoramio.jpg
+    作者/Author: fading · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AYellow_River_-_panoramio.jpg
+- [deer_snow] 飞雪连天射白鹿——…
+    Rentier fws 1.jpg
+    作者/Author: Jon Nickles · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3ARentier_fws_1.jpg
+- [north_wide] 这是北方的雪啊。…
+    20130731内蒙杭锦旗至鄂托克旗G109国道边雷暴云 - panoramio.jpg
+    作者/Author: fish4fish · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A20130731%E5%86%85%E8%92%99%E6%9D%AD%E9%94%A6%E6%97%97%E8%87%B3%E9%84%82%E6%89%98%E5%85%8B%E6%97%97G109%E5%9B%BD%E9%81%93%E8%BE%B9%E9%9B%B7%E6%9A%B4%E4%BA%91_-_panoramio.jpg
+- [steppe_sky] 在胡天八月即飞雪的天空下，…
+    Bayan-Bulak-Kaidu.jpg
+    作者/Author: MichaelE · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3ABayan-Bulak-Kaidu.jpg
+- [qinqiang] 秦腔总是如狼烟般冲天而起，…
+    Yang Guan Dunhuang Jiuquan Gansu China 敦煌 阳关遗址 - panoramio (12).jpg
+    作者/Author: Hiroki Ogawa · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3AYang_Guan_Dunhuang_Jiuquan_Gansu_China_%E6%95%A6%E7%85%8C_%E9%98%B3%E5%85%B3%E9%81%97%E5%9D%80_-_panoramio_%2812%29.jpg
+- [ansai] 那是苦难生命的呐喊，…
+    Somewhere in Songjiachuan, Wubu (20151229131904).jpg
+    作者/Author: N509FZ · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3ASomewhere_in_Songjiachuan%2C_Wubu_%2820151229131904%29.jpg
+- [blizzard] 如暴风雪般抽打得我的脸与心，像刀割一般痛。…
+    Loess landscape china.jpg
+    作者/Author: Till Niermann (User:Till.niermann) · 许可/License: GFDL
+    https://commons.wikimedia.org/wiki/File%3ALoess_landscape_china.jpg
+- [rice_planting] 温暖湿润、风调雨顺的气候，让南方人民种稻植桑…
+    大寨晨光 - panoramio (10).jpg
+    作者/Author: jiang-wen-jie · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%A4%A7%E5%AF%A8%E6%99%A8%E5%85%89_-_panoramio_%2810%29.jpg
+- [mulberry] 温暖湿润、风调雨顺的气候，让南方人民种稻植桑…
+    Morus-alba.jpg
+    作者/Author: GerardM · 许可/License: CC BY-SA 2.1 es
+    https://commons.wikimedia.org/wiki/File%3AMorus-alba.jpg
+- [wine_jars] 酿酒水、纺丝绸，…
+    ShaoxingwinefromXianHengInn.jpg
+    作者/Author: Janine Cheung · 许可/License: CC BY-SA 2.0
+    https://commons.wikimedia.org/wiki/File%3AShaoxingwinefromXianHengInn.jpg
+- [silk] 酿酒水、纺丝绸，…
+    Silk raw 01a.jpg
+    作者/Author: Kuebi = Armin Kübelbeck · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3ASilk_raw_01a.jpg
+- [garden] 富足的生活，又让南方的才子佳人多如鸳鸯蝴蝶。…
+    Flying Rainbow Bridge (6399173931).jpg
+    作者/Author: kevinmcgill from Den Bosch, Netherlands · 许可/License: CC BY-SA 2.0
+    https://commons.wikimedia.org/wiki/File%3AFlying_Rainbow_Bridge_%286399173931%29.jpg
+- [ducks] 富足的生活，又让南方的才子佳人多如鸳鸯蝴蝶。…
+    Mandarin ducks by the Weiming Lake of Peking University 16.jpg
+    作者/Author: 星外之神 · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AMandarin_ducks_by_the_Weiming_Lake_of_Peking_University_16.jpg
+- [study] 南方文人显得轻薄小气、无病呻吟，…
+    4 trésors du lettre.jpg
+    作者/Author: Ursus · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A4_tr%C3%A9sors_du_lettre.jpg
+- [qinhuai_boats] 总是和秦淮八艳、红楼裙钗之类的红粉佳人藕断丝…
+    夜泊秦淮1.jpg
+    作者/Author: 极度深寒 · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%A4%9C%E6%B3%8A%E7%A7%A6%E6%B7%AE1.jpg
+- [qinhuai8] 总是和秦淮八艳、红楼裙钗之类的红粉佳人藕断丝…
+    Portrait of Liu Rushi.jpg
+    作者/Author: Yu Ji, 1738-1823 & Cheng Tinglu, 1796-1858 · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3APortrait_of_Liu_Rushi.jpg
+- [honglou] 总是和秦淮八艳、红楼裙钗之类的红粉佳人藕断丝…
+    Hongloumeng2.jpg
+    作者/Author: unknown · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3AHongloumeng2.jpg
+- [lotus] 总是和秦淮八艳、红楼裙钗之类的红粉佳人藕断丝…
+    Sacred lotus Nelumbo nucifera.jpg
+    作者/Author: T.Voekler · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3ASacred_lotus_Nelumbo_nucifera.jpg
+- [liyu] 那李煜做了一国之君，…
+    Li Yu scth.jpg
+    作者/Author: Wang Qi (1529 - 1612) · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3ALi_Yu_scth.jpg
+- [hanxizai] 把所有的心思全花在吟风弄月、捏弄三寸金莲上，…
+    Gu Hongzhong's Night Revels 1 edit.jpg
+    作者/Author: After Gu Hongzhong · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3AGu_Hongzhong%27s_Night_Revels_1_edit.jpg
+- [ruins] 这样的国，岂有不亡不破之理？…
+    Nanjing Ming Palace-Site of Fengtian Gate09.jpg
+    作者/Author: Kallgan · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3ANanjing_Ming_Palace-Site_of_Fengtian_Gate09.jpg
+- [desert] 寒冷干旱让北方多风光，常常是荒沙千里、寸草不…
+    Small Dunes of Badain Jaran Desert.JPG
+    作者/Author: Sjoerd van Oort · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3ASmall_Dunes_of_Badain_Jaran_Desert.JPG
+- [gobi] 寒冷干旱让北方多风光，常常是荒沙千里、寸草不…
+    Yardangs near Dunhuang 2.jpg
+    作者/Author: Dcpeets · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AYardangs_near_Dunhuang_2.jpg
+- [yardang] 风不调雨不顺的气候，给人类的生存雪上加霜，…
+    Yardangs near Dunhuang 1.jpg
+    作者/Author: Dcpeets · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AYardangs_near_Dunhuang_1.jpg
+- [tongwan] 恶劣的生存条件，造成了强硬的民魂。…
+    XiXia Tomb 3 F.jpg
+    作者/Author: BabelStone · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AXiXia_Tomb_3_F.jpg
+- [banners] 只有狂风才吹得起猎猎大纛，…
+    Ordos.Chingis Khaan mausolee.süld et khoshuu.jpg
+    作者/Author: Popolon · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AOrdos.Chingis_Khaan_mausolee.s%C3%BCld_et_khoshuu.jpg
+- [terracotta_face] 只有苦难才塑得出坚毅筋骨。…
+    51714-Terracota-Army.jpg
+    作者/Author: xiquinhosilva · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3A51714-Terracota-Army.jpg
+- [jiayuguan] 那些在血河里沉浮、在沙场上的拼杀的男儿，…
+    嘉峪关7.JPG
+    作者/Author: Xiaohan4749 · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%98%89%E5%B3%AA%E5%85%B37.JPG
+- [genghis_portrait] 出人头地，成了杀人如麻的一代枭雄，…
+    YuanEmperorAlbumGenghisPortrait.jpg
+    作者/Author: Unknown authorUnknown author · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3AYuanEmperorAlbumGenghisPortrait.jpg
+- [north_epic] 发生在北方冰天雪地的故事，哪一个不令人荡气回…
+    黄崖关长城 - Great Wall at Huangyaguan - 2015.10 - panoramio (2).jpg
+    作者/Author: rheins · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E9%BB%84%E5%B4%96%E5%85%B3%E9%95%BF%E5%9F%8E_-_Great_Wall_at_Huangyaguan_-_2015.10_-_panoramio_%282%29.jpg
+- [scholar] 南方的才子北方的将，…
+    唐寅.jpg
+    作者/Author: 張靈繪 · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3A%E5%94%90%E5%AF%85.jpg
+- [greatwall_wide] 一部中华民族史，就是北方游牧民族与南方农耕民…
+    Jiankou Great Wall.jpg
+    作者/Author: Ang Cheung · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AJiankou_Great_Wall.jpg
+- [feast] 在北方的餐桌上，北方男人的好胃口又一次让我目…
+    Khorkhog 2.JPG
+    作者/Author: Brücke-Osteuropa · 许可/License: Public domain
+    https://commons.wikimedia.org/wiki/File%3AKhorkhog_2.JPG
+- [paomo] 一个个还端起比脑袋还大的家伙，再吞两碗羊肉泡…
+    Yangrou Paomo.JPG
+    作者/Author: Danielinblue · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AYangrou_Paomo.JPG
+- [camels_snow] 然后拍拍手，走向风雪弥漫的大漠，去对抗风沙一…
+    Mongolia (35427009881).jpg
+    作者/Author: Christopher Michel from San Francisco, USA · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3AMongolia_%2835427009881%29.jpg
+- [rice_bowl] 而南方的男子吃什么呢？米饭、豆浆、牛奶——…
+    Meshi 001.jpg
+    作者/Author: Ocdp · 许可/License: CC0
+    https://commons.wikimedia.org/wiki/File%3AMeshi_001.jpg
+- [soymilk] 而南方的男子吃什么呢？米饭、豆浆、牛奶——…
+    Doujiang and youtiao Taipei.jpg
+    作者/Author: KQuhen · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3ADoujiang_and_youtiao_Taipei.jpg
+- [milk] 而南方的男子吃什么呢？米饭、豆浆、牛奶——…
+    Milk-bottle&cap,japan.JPG
+    作者/Author: katorisi · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3AMilk-bottle%26cap%2Cjapan.JPG
+- [shanghai] 我身边那些离开空调、私家车、银行卡就没活的上…
+    Huangpujiang River and Lujiazui Area at night 20150913-5.JPG
+    作者/Author: そらみみ (Soramimi) · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AHuangpujiang_River_and_Lujiazui_Area_at_night_20150913-5.JPG
+- [chocolate] 更是吃巧克力甜点、品法国干红，…
+    Chocolate fudge cake.jpg
+    作者/Author: Tracy Hunter from Kabul,, Afghanistan · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3AChocolate_fudge_cake.jpg
+- [redwine] 更是吃巧克力甜点、品法国干红，…
+    Château Lafite Rothschild and glass.jpg
+    作者/Author: Renzo Grosso · 许可/License: CC-BY-SA-3.0
+    https://commons.wikimedia.org/wiki/File%3ACh%C3%A2teau_Lafite_Rothschild_and_glass.jpg
+- [bund] 然后用纸巾拭净嘴角，挽着衣香鬓影的漂亮美眉，…
+    Shanghai (21717876044).jpg
+    作者/Author: Stefan Wagener · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3AShanghai_%2821717876044%29.jpg
+- [qipao] 然后用纸巾拭净嘴角，挽着衣香鬓影的漂亮美眉，…
+    Cheongsam at the National Museum of Singapore - 20120406.jpg
+    作者/Author: Jacklee. · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3ACheongsam_at_the_National_Museum_of_Singapore_-_20120406.jpg
+- [cinema] 然后用纸巾拭净嘴角，挽着衣香鬓影的漂亮美眉，…
+    国泰电影院CATHAY MOVIE THEATER.jpg
+    作者/Author: 不秋齋主人 · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%9B%BD%E6%B3%B0%E7%94%B5%E5%BD%B1%E9%99%A2CATHAY_MOVIE_THEATER.jpg
+- [yellow_leaves] 南方落红殆尽、黄叶萧萧，这便是冬天。…
+    Ginkgo biloba. filare.jpg
+    作者/Author: This photo was taken by Susanna Giaccai. Feel free to use my photos, but please mention me as the author and if you want send me a message. or mailto:giaccai@pm.me · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AGinkgo_biloba._filare.jpg
+- [summer_lotus] 进入盛夏。…
+    Hulun Buir.jpg
+    作者/Author: Emmazzye · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AHulun_Buir.jpg
+- [camels_river] 黄河岸边走着骆驼与牦牛；…
+    Camel convoys in Shapotou (20171005173358).jpg
+    作者/Author: N509FZ · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3ACamel_convoys_in_Shapotou_%2820171005173358%29.jpg
+- [yaks] 黄河岸边走着骆驼与牦牛；…
+    Bos grunniens at Letdar on Annapurna Circuit.jpg
+    作者/Author: travelwayoflife · 许可/License: CC BY-SA 2.0
+    https://commons.wikimedia.org/wiki/File%3ABos_grunniens_at_Letdar_on_Annapurna_Circuit.jpg
+- [peacock] 长江岸边腾飞起孔雀与凤凰。…
+    Indian Peacock in Tholpetty Wildlife Sanctuary 01.JPG
+    作者/Author: Praveenp · 许可/License: CC BY-SA 4.0
+    https://commons.wikimedia.org/wiki/File%3AIndian_Peacock_in_Tholpetty_Wildlife_Sanctuary_01.JPG
+- [phoenix] 长江岸边腾飞起孔雀与凤凰。…
+    Golden Pheasant, Tangjiahe Nature Reserve.jpg
+    作者/Author: Jmhullot · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3AGolden_Pheasant%2C_Tangjiahe_Nature_Reserve.jpg
+- [hukou] 北方黄河像男人，是龙的子孙；…
+    Hukou Waterfall.jpg
+    作者/Author: Leruswing · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AHukou_Waterfall.jpg
+- [dragon_wall] 北方黄河像男人，是龙的子孙；…
+    The 3rd Dragon from the left, Nine-Dragon Wall, Datong.jpg
+    作者/Author: David Bacon · 许可/License: CC BY 2.0
+    https://commons.wikimedia.org/wiki/File%3AThe_3rd_Dragon_from_the_left%2C_Nine-Dragon_Wall%2C_Datong.jpg
+- [yangtze] 南方的长江像女儿，是凤的传人。…
+    The Qutang Gorge along the Yangtze river.JPG
+    作者/Author: Chen Hualin · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AThe_Qutang_Gorge_along_the_Yangtze_river.JPG
+- [phoenix2] 南方的长江像女儿，是凤的传人。…
+    Chinese-phoenix-from-nanning.jpg
+    作者/Author: unknown · 许可/License: CC BY-SA 3.0
+    https://commons.wikimedia.org/wiki/File%3AChinese-phoenix-from-nanning.jpg
+- [ocean] 那一片无垠的蔚蓝色，…
+    Yalong bay - panoramio (2).jpg
+    作者/Author: Tanya Dedyukhina · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3AYalong_bay_-_panoramio_%282%29.jpg
+- [ocean2] 是北方和南方所共同向往的——…
+    北海银滩的海滩 - panoramio.jpg
+    作者/Author: 史氏 · 许可/License: CC BY 3.0
+    https://commons.wikimedia.org/wiki/File%3A%E5%8C%97%E6%B5%B7%E9%93%B6%E6%BB%A9%E7%9A%84%E6%B5%B7%E6%BB%A9_-_panoramio.jpg
