@@ -28,8 +28,8 @@ Custom domain later? Add it under Settings → Pages and change `url` in `_confi
 | Pin a post to the top of the Notebook page | add `pinned: true` to its front matter |
 | Post a paper reading (explainer of a paper) | use `format: video` (or `article`) and add `filters: [paper, note]` so it also shows under Papers and Notes |
 | Add a paper | add a block at the top of `_data/publications.yml` and a graphic in `assets/img/pubs/` |
-| Give a project a different list card image | add `thumb:` and `thumb_alt:` (1536×1024) to the project; the case-study page keeps using `cover:` |
-| Add a project | add `_projects/my-project.md` and a cover in `assets/img/projects/` |
+| Give a project a different list card image | add `thumb:` and `thumb_alt:` to the project (see [Cover images](#cover-images)); the case-study page keeps using `cover:` |
+| Add a project | add `_projects/my-project.md` and a cover in `assets/img/projects/` (see [Cover images](#cover-images)) |
 | Change jobs, education, skills | `_data/experience.yml`, `_data/education.yml`, `_data/skills.yml` |
 | Change links, email, bio note | `_config.yml` |
 | Change Fig. 0 on the home page | `_data/fig0.yml` |
@@ -89,7 +89,7 @@ Copy an existing block in `_data/publications.yml`. The fields that matter:
 
 ### Abstract graphics
 
-The 13 paper graphics and 3 project covers are original SVG schematics drawn in one visual style, so they can be published without copyright concerns. Two ways to add one for a new paper:
+The 13 paper graphics are original schematics drawn in one visual style, so they can be published without copyright concerns. Project covers are PNG files with their own rules, see [Cover images](#cover-images). Two ways to add a graphic for a new paper:
 
 1. **Your own schematic.** Export a 16:10 image (e.g. 1280×800 PNG or an SVG) from BioRender, Illustrator, or PowerPoint into `assets/img/pubs/`. BioRender figures need a publication license for use on a website.
 2. **The published graphical abstract.** Only for open-access papers under CC BY (for example STTT, Frontiers, Nature Biotechnology, Cancers here). Add a credit line to the paper's `summary`, e.g. "Graphical abstract from Li et al., *Signal Transduct Target Ther* 2026, CC BY 4.0." Don't use figures from subscription papers (Cell, Med, JPCB, ACS Nano, Nano Letters) without the publisher's permission.
@@ -107,7 +107,11 @@ period: "2026"
 role: "What you did"
 stack: [Python, PyTorch]
 cover: /assets/img/projects/my-project.png
+cover_width: 1536
+cover_height: 1024
 cover_alt: "Describe what the image shows."
+thumb: /assets/img/projects/my-project-thumb.webp   # optional, list card image
+thumb_alt: "Describe what the card image shows."
 repo: "https://github.com/…"      # optional
 paper: "https://doi.org/…"         # optional
 demo: "https://…"                  # optional
@@ -122,6 +126,23 @@ outcomes:                          # optional, up to 3 shown on cards
 ```
 
 The home page shows the first three projects by `order`.
+
+### Cover images
+
+Projects use a `thumb` and a `cover`; Notebook posts use an `abstract`. All three are 1536×1024 (3:2).
+
+| Image | Where it shows | Format | File |
+|---|---|---|---|
+| `thumb` | project cards on the home page and Projects page | WebP, under 250 KB | `assets/img/projects/<short-name>-thumb.webp` |
+| `cover` | top of the project's case-study page; also the card if there is no `thumb` | PNG | `assets/img/projects/<short-name>.png` |
+| `abstract` | post cards on the Notebook page and in the home page Notebook list | PNG | `assets/img/notebook/<short-name>/abstract.png` |
+
+The templates don't check size, format, or language, so these are conventions to follow:
+
+- **Names.** `<short-name>` is a name you choose. It doesn't have to match the Markdown file name, because the page finds the image through the path in its front matter (`thumb:`, `cover:`, or `image:` for posts).
+- **Cover size.** Set `cover_width: 1536` and `cover_height: 1024`. Without them the template writes 640×400, which is the wrong ratio.
+- **Text in the image** is in English. The film project (`_projects/rain-snow-film.md`) is the exception: its card uses the Chinese title, is stored in `assets/img/entertainment/`, and has no `cover`.
+- **Posts have no separate `thumb`.** Their cards use `abstract.png`, which is not inserted into the post page itself. See [Notebook graphics](#notebook-graphics).
 
 ---
 
@@ -147,7 +168,7 @@ See `docs/THEME.md` for the colour tokens, type, and the reasoning behind "Two C
 
 ### Notebook graphics
 
-Every Notebook post can show a small graphical abstract next to its title on the Notebook page (the home page list stays text-only). Add two lines to the post's front matter:
+Every Notebook post can show a small graphical abstract next to its title on the Notebook page and in the home page Notebook list. It is not inserted into the post page itself. Add two lines to the post's front matter:
 
 ```yaml
 image: /assets/img/notebook/<post-folder>/abstract.png   # 1536×1024 (3:2), simple and hand-drawn
