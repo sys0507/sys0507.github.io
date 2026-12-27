@@ -1,0 +1,36 @@
+---
+layout: default
+body_class: learning-page
+---
+{%- assign heading = page.heading | default: page.title -%}
+<article class="wrap project channel-{{ page.channel }}">
+  <header class="project-head">
+    <p class="post-kicker"><a href="{{ '/learning/' | relative_url }}">Learning</a> <span aria-hidden="true">/</span> <span class="channel-tag channel-{{ page.channel }}">{{ page.tag }}</span></p>
+    <h1>{{ heading }}</h1>
+    <p class="project-subtitle">{{ page.lede | smartify }}</p>
+    {%- if page.study_url %}
+    <p class="hero-actions"><a class="btn btn--ghost" href="{{ page.study_url | relative_url }}">Sign in to study</a></p>
+    {%- endif %}
+  </header>
+
+  <dl class="facts">
+    <div><dt>Status</dt><dd>{{ page.status }}</dd></div>
+    {%- if page.plan %}<div><dt>Plan</dt><dd>{{ page.plan }}</dd></div>{% endif %}
+    {%- if page.time %}<div><dt>Time</dt><dd>{{ page.time }}</dd></div>{% endif %}
+    {%- if page.track %}<div><dt>Track</dt><dd>{{ page.track }}</dd></div>{% endif %}
+  </dl>
+
+  <figure class="plate plate--wide">
+    <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}" width="{{ page.cover_width | default: 1536 }}" height="{{ page.cover_height | default: 1024 }}" fetchpriority="high">
+    {%- if page.cover_caption %}<figcaption>{{ page.cover_caption }}</figcaption>{% endif %}
+  </figure>
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  <p class="project-links project-links--end">
+    {%- if page.study_url %}<a class="btn btn--ghost" href="{{ page.study_url | relative_url }}">Sign in to study</a>{% endif -%}
+    <a class="btn btn--ghost" href="{{ '/learning/' | relative_url }}">All topics</a>
+  </p>
+</article>

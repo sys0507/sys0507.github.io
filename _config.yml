@@ -49,6 +49,9 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
+  learning:
+    output: true
+    permalink: /learning/:name/
 
 permalink: /notebook/:year/:title/
 
@@ -57,6 +60,11 @@ defaults:
     values: { layout: post }
   - scope: { path: "", type: projects }
     values: { layout: project }
+  - scope: { path: "", type: learning }
+    values: { layout: learning }
+  # Sign-in study areas (learning/<topic>/app/) stay out of sitemap.xml
+  - scope: { path: "learning/*/app" }
+    values: { sitemap: false }
   - scope: { path: "" }
     values: { image: /assets/img/og-image.png }
 

@@ -346,6 +346,13 @@ html:has(.lightbox[open]) { overflow: hidden; }
 .tl-body h3 { font-size: 1.08rem; font-weight: 650; }
 .tl-body p { color: var(--ink-2); margin-top: .25rem; font-size: .98rem; }
 
+/* week-by-week plan on Learning pages (sits inside .prose) */
+.prose .plan-weeks { padding: 0; margin-top: 1.4em; font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.55; }
+.prose .plan-weeks li + li { margin-top: 0; }
+.prose .plan-weeks h3 { font-size: 1.08rem; font-weight: 650; line-height: 1.3; margin: 0; }
+.prose .plan-weeks p { margin-top: .25rem; }
+.channel-code .plan-weeks .tl-body::before { background: var(--code); }
+
 /* ---------- toolkit ---------- */
 .toolkit { display: grid; gap: 2rem 2.5rem; }
 @media (min-width: 48rem) { .toolkit { grid-template-columns: 1fr 1fr; align-items: start; } }
@@ -490,8 +497,12 @@ html:has(.lightbox[open]) { overflow: hidden; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
 }
 
-@media (max-width: 40rem) {
-  .site-nav { order: 3; width: 100%; margin-left: 0; overflow-x: auto; gap: 1.4rem; padding-bottom: .1rem; }
+@media (max-width: 48rem) {
+  .site-nav { order: 3; width: 100%; margin-left: 0; gap: 1.4rem; padding-bottom: .1rem; }
+}
+/* phones: six items don't fit on one line, so two even rows of three */
+@media (max-width: 36rem) {
+  .site-nav { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: .1rem .5rem; }
 }
 
 @media print {
