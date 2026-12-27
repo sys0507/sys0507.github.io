@@ -7,8 +7,7 @@
   if (!cfg.url || !cfg.publishableKey) return view('unavailable');
   if (!('serviceWorker' in navigator) || !self.caches) { view('unavailable'); return say('This browser cannot open the study pages. Private windows often block them. Try a normal window.', true) }
 
-  const recovering = /[#&]type=recovery/.test(location.hash);
-  const { client, sync, forget, pending } = self.learningSync, bucket = client.storage.from('learning');
+  const { client, sync, forget, pending, hash } = self.learningSync, recovering = /[#&]type=recovery/.test(hash), bucket = client.storage.from('learning');
   const cached = async () => (await (await caches.open(STUDY)).keys()).length > 0;
   const open = () => location.replace(cfg.start);
 
@@ -91,5 +90,5 @@
     view('signin'); return say('That reset link has expired. Request a new one.', true);
   }
   const { data: { session }, error } = await client.auth.getSession();
-  if (session || error && await cached()) start().catch(fail); else { view('signin'); if (/error_code=/.test(location.hash)) say('That reset link has expired. Request a new one.', true) }
+  if (session || error && await cached()) start().catch(fail); else { view('signin'); if (/error_code=/.test(hash)) say('That reset link has expired. Request a new one.', true) }
 })();
