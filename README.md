@@ -30,6 +30,7 @@ Custom domain later? Add it under Settings → Pages and change `url` in `_confi
 | Add a paper | add a block at the top of `_data/publications.yml` and a graphic in `assets/img/pubs/` |
 | Give a project a different list card image | add `thumb:` and `thumb_alt:` to the project (see [Cover images](#cover-images)); the case-study page keeps using `cover:` |
 | Add a project | add `_projects/my-project.md` and a cover in `assets/img/projects/` (see [Cover images](#cover-images)) |
+| Add a learning topic | add `_learning/my-topic.md` and its images in `assets/img/learning/` (see [A new learning topic](#a-new-learning-topic)) |
 | Change jobs, education, skills | `_data/experience.yml`, `_data/education.yml`, `_data/skills.yml` |
 | Change links, email, bio note | `_config.yml` |
 | Change Fig. 0 on the home page | `_data/fig0.yml` |
@@ -126,6 +127,16 @@ outcomes:                          # optional, up to 3 shown on cards
 ```
 
 The home page shows the first three projects by `order`.
+
+### A new learning topic
+
+Copy `_learning/claude-certified-developer-foundations.md`. The file name becomes the address (`/learning/<file-name>/`), and the topic appears on the Learning page by `order`.
+
+- `heading` is the name shown on the page and the card; `title` is the browser tab and search-result title.
+- `tag`, `period` and `link_text` set the small label, the status and the link on the card. `status`, `plan`, `time` and `track` fill the facts row.
+- `weeks` is a list of `title` and `goal`; `{% include learning-weeks.html weeks=page.weeks %}` draws it in the body.
+- `study_url` (optional) adds the "Sign in to study" button. Static files for a sign-in area go in `learning/<file-name>/app/`; `_config.yml` keeps that folder out of the sitemap.
+- `cover` and `thumb` follow the sizes in [Cover images](#cover-images), stored in `assets/img/learning/`.
 
 ### Cover images
 

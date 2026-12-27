@@ -1,5 +1,6 @@
 {%- assign pr = include.project -%}
 {%- assign href = pr.href | default: pr.url -%}
+{%- assign heading = pr.heading | default: pr.title -%}
 <article class="project-row channel-{{ pr.channel }}">
   <a class="project-fig" href="{{ href | relative_url }}" tabindex="-1" aria-hidden="true">
     {%- if pr.thumb %}
@@ -9,9 +10,9 @@
     {%- endif %}
   </a>
   <div class="project-body">
-    <p class="project-meta"><span class="channel-tag">{% case pr.channel %}{% when 'code' %}Code{% when 'merge' %}Research + code{% when 'fun' %}Entertainment{% else %}Research{% endcase %}</span><span class="period">{{ pr.period }}</span></p>
+    <p class="project-meta"><span class="channel-tag">{% if pr.tag %}{{ pr.tag }}{% else %}{% case pr.channel %}{% when 'code' %}Code{% when 'merge' %}Research + code{% when 'fun' %}Entertainment{% else %}Research{% endcase %}{% endif %}</span><span class="period">{{ pr.period }}</span></p>
     {%- assign hl = include.level | default: 3 -%}
-    <h{{ hl }} class="project-title"><a href="{{ href | relative_url }}">{{ pr.title }}</a></h{{ hl }}>
+    <h{{ hl }} class="project-title"><a href="{{ href | relative_url }}">{{ heading }}</a></h{{ hl }}>
     <p class="project-lede">{{ pr.lede | smartify }}</p>
     {%- if pr.outcomes %}
     <ul class="outcomes" role="list">
@@ -22,7 +23,7 @@
     {%- endif %}
     {% include stack-chips.html items=pr.stack extra=pr.keywords %}
     <p class="project-links">
-      <a href="{{ href | relative_url }}">{% if pr.link_text %}{{ pr.link_text }}{% else %}Read the case study{% endif %}<span class="visually-hidden">: {{ pr.title }}</span></a>
+      <a href="{{ href | relative_url }}">{% if pr.link_text %}{{ pr.link_text }}{% else %}Read the case study{% endif %}<span class="visually-hidden">: {{ heading }}</span></a>
       {%- if pr.repo %}<a href="{{ pr.repo }}">Source on GitHub</a>{% endif -%}
       {%- if pr.paper %}<a href="{{ pr.paper }}">Paper</a>{% endif -%}
     </p>

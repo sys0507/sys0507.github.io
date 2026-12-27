@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#F3F5F4">
+<title>Sign in · Claude Certified Developer – Foundations (CCDV-F)</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header><a class="brand" href="/"><img src="mark.svg" alt="" width="28" height="28">Miao Li</a><a href="../">About this topic</a></header>
+<main>
+<p class="kicker"><a href="/learning/">Learning</a> <span aria-hidden="true">/</span> Private study area</p>
+<h1>Claude Certified Developer&nbsp;– Foundations <span>(CCDV-F)</span></h1>
+<section data-view="working"><p>One moment…</p></section>
+<section data-view="signin" hidden>
+<form id="signin">
+<label for="email">Email</label><input id="email" type="email" autocomplete="username" required>
+<label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required>
+<button>Sign in</button> <button type="button" class="ghost" id="forgot">Forgot password</button>
+</form>
+<p class="note">This area is for its owner. There is no public sign-up.</p>
+</section>
+<section data-view="newpass" hidden>
+<form id="newpass"><label for="newpassword">New password</label><input id="newpassword" type="password" autocomplete="new-password" minlength="12" required><p class="note">Use at least 12 characters.</p><button>Save password</button></form>
+</section>
+<section data-view="account" hidden>
+<p><a class="btn" id="continue" href="study/Start-Here.html">Open the dashboard</a></p>
+<h2>Study files</h2>
+<label for="upload">Add or replace <code>ccdv-f-bundle.json</code></label><input id="upload" type="file" accept=".json,application/json">
+<h2>This device</h2>
+<p>Signing out removes the study pages and progress from this browser. Synced progress stays in your account.</p>
+<button type="button" class="ghost" id="signout">Sign out</button>
+</section>
+<section data-view="unavailable" hidden><p>The study area is not open yet.</p></section>
+<p id="message" role="status" aria-live="polite"></p>
+<noscript><p>Turn on JavaScript to sign in.</p></noscript>
+</main>
+<script src="config.js"></script><script src="supabase.js"></script><script src="sync.js"></script><script src="app.js"></script>
+</body>
+</html>

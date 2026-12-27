@@ -1,0 +1,13 @@
+---
+layout: page
+title: "Learning"
+heading: "Learning"
+description: "Study plans by Miao Li: what is being learned, how each plan is structured, and which skills it covers."
+lede: "What I'm studying now, and how I've set it up. Each topic has a public overview of its plan and the skills it covers."
+---
+{%- assign topics = site.learning | sort: "order" -%}
+<div class="project-list project-list--page">
+  {%- for topic in topics %}
+    {% include project-row.html project=topic eager=forloop.first level=2 %}
+  {%- endfor %}
+</div>

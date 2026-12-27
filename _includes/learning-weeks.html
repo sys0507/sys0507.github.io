@@ -1,0 +1,12 @@
+{%- comment -%}
+  Week-by-week list for a Learning topic; the week number is the position in the list.
+  Usage: {% raw %}{% include learning-weeks.html weeks=page.weeks %}{% endraw %}
+{%- endcomment -%}
+<ol class="timeline plan-weeks" role="list">
+  {%- for w in include.weeks %}
+  <li>
+    <span class="tl-years">Week {{ forloop.index }}</span>
+    <div class="tl-body"><h3>{{ w.title }}</h3><p>{{ w.goal }}</p></div>
+  </li>
+  {%- endfor %}
+</ol>
